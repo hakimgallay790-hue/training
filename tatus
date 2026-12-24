@@ -1,0 +1,13 @@
+[1mdiff --git a/main.py b/main.py[m
+[1mindex dd2b47f..8545aca 100644[m
+[1m--- a/main.py[m
+[1m+++ b/main.py[m
+[36m@@ -12,4 +12,5 @@[m [mprint("======================")[m
+ [m
+ print("Name:", name)[m
+ print("Age:", age)[m
+[31m-print("City:", city)[m
+\ No newline at end of file[m
+[32m+[m[32mprint("City:", city)[m
+[32m+[m[32mprint("Welcome to my application!")[m
+\ No newline at end of file[m
